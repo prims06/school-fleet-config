@@ -1,0 +1,4 @@
+# Signed manifests and content addressed files are byte exact.
+clients/**/config.json -text
+clients/**/assets/** -text
+clients/**/templates/** -text
