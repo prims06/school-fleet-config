@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "configVersion": 1,
+  "configVersion": 2,
   "product": "school",
   "client": {
     "id": "essaischool2912",
@@ -115,9 +115,66 @@
     "enc": "AzXA9yS/fzR4DQUyF15Orxax/ZWrQiiW/zUE15fIKSxreNB7CEqrMFumwWmTO4W3KjuM1LKnLzZRyXZECpF9gdZQ8GC1VTjLMyef5ICFStFK8/XrKPmfFkDnL/2hnXVzPT0tE2uK4t3mlMYbaoF5RJ2n9fwPlH09ZX7NAJJTNXDAwBw+AnttVVvfaqsLSN2BQ3yPLjcm/Ee+2DHEn7Mewf6QJFrOMLZIW2R9w4vKJXRVsEAGclCW2tlJN9WucjYDt/jmUNZB1lzI7PM6h7IIKOp32fovzYewUaWGaVF8sPiFqka7E9bZE6cpBps/ksVilIIs72IQFjpNp1r+SQG+LiGSYIHib3Si446Lv8gIivENbYaab+epwsjpvDJu8c1U3noY/tkaIYmknt0J5tpqirvfevZ7E99GD8utLgaRe3jdmoOJbrpcQbJw4kfFyXnPQud7j7sSse9zTM4ulz8Ff8iky4GdH8nMbfq7QJ+bHgFXElU1Q2wYBY62bN8F/bu7zT9yI2AiZ0eInLbY93Zlre1JzQFoA6WJsRx/d967CejfypZuX68r9ny89gLG2UNsKs29k9VWE+c2Wg=="
   },
   "license": {
-    "enc": "EEvcnnN2mSVf+0IK8jk7oyCTlnYpjiPd7MAxOn5BJ7AoaZbOe4HT0cueBEOEsqQwHa9fEpjpCJ3JRaAsNTnnSmgwi7bQtpO2Dm4jFQInXdXwtro8gPWx+IGkwC6m4he7P5PUisft",
+    "enc": "ZonhURt0/PK+qfoG9WGH8ftle7kEMbQ7N/lnAtPBzYXsPerbh29avqjWvmQPn3t1+/iLDOumhjJaTjns2tPbSRlIt/znur+m52FyEC2/vwhEDRlMTE0H3hujuv+GfS9cTn8BgmTO",
     "key_version": 1
   },
-  "license_plans": [],
-  "subscription_support": {}
+  "license_plans": [
+    {
+      "id": 2,
+      "code": "SUR_MESURE",
+      "label": "Sur mesure",
+      "modules": [
+        "SCOLARITE",
+        "NOTES",
+        "MATERNELLE",
+        "FINANCE",
+        "TRESORERIE",
+        "CAISSE",
+        "COMPTA",
+        "IMPORT"
+      ],
+      "capabilities": [
+        "STUDENTS",
+        "GUARDIANS",
+        "ENROLLMENTS",
+        "CLASSROOMS",
+        "GRADE_ENTRY",
+        "RESULTS",
+        "BULLETINS",
+        "APPRECIATIONS",
+        "PRESCHOOL",
+        "PRESCHOOL_BULLETINS",
+        "FEE_STRUCTURES",
+        "FEE_COLLECTION",
+        "RECOVERY",
+        "MERIT_EXEMPTIONS",
+        "TREASURY_ACCOUNTS",
+        "EXPENSES",
+        "TRANSFERS",
+        "FINANCIAL_REPORTS",
+        "CASH_SESSIONS",
+        "ACCOUNTING",
+        "IMPORT"
+      ]
+    }
+  ],
+  "subscription_support": {},
+  "subscription": {
+    "startsAt": "2026-12-29",
+    "expiresAt": "2027-01-29",
+    "months": null,
+    "reminderDays": 30,
+    "subscription_id": "SUB-000002",
+    "product_id": "school",
+    "tenant_id": "essaischool2912",
+    "plan_id": "SUR_MESURE",
+    "plan_token_id": 2,
+    "kind": "renewal",
+    "entitlement_version": 1,
+    "valid_until": "2027-01-29",
+    "status": "ACTIVE",
+    "grace_period_days": 0,
+    "on_expiry": "EXPIRED_READ_ONLY",
+    "license_key_version": 1
+  }
 }
