@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "configVersion": 1,
+  "product": "school",
+  "client": {
+    "id": "essaischool2912",
+    "slug": "eszaauqavthjaf4r",
+    "name": "Essai Console School 2912",
+    "shortName": "Essai Console School 2912",
+    "description": "",
+    "slogan": "",
+    "tagline": ""
+  },
+  "company": {
+    "legalName": "Essai Console School 2912",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "city": "",
+    "siege": "",
+    "rccm": "",
+    "niu": "",
+    "capitalSocial": "",
+    "bankAccount": "",
+    "bankAgency": ""
+  },
+  "invoicing": {
+    "currency": "XAF",
+    "currencySymbol": "FCFA",
+    "invoiceTitle": "",
+    "receiptFooter": ""
+  },
+  "tenant": {
+    "prefix": "essaischool2912_",
+    "localDbName": "essaischool2912_db"
+  },
+  "branding": {
+    "brand": "#0E7490",
+    "logo": null,
+    "icon": null,
+    "cover": null
+  },
+  "locale": {
+    "default": "fr",
+    "available": [
+      "fr"
+    ]
+  },
+  "state": {
+    "enabled": true,
+    "message": ""
+  },
+  "documentTemplates": {
+    "preschoolBulletinByOrder": {
+      "MAT_FR": {
+        "template": {
+          "path": "templates/preschoolBulletinByOrder-MAT_FR-0d53fd3a630122bb6222db93cb5c5f1027525fa67baeab06e3e5e2c3586b58f1.hbs",
+          "sha256": "0d53fd3a630122bb6222db93cb5c5f1027525fa67baeab06e3e5e2c3586b58f1",
+          "size": 264185,
+          "mime": "text/html"
+        },
+        "size": "A4"
+      }
+    },
+    "bulletinByOrder": {
+      "PRI_FR": {
+        "template": {
+          "path": "templates/bulletinByOrder-PRI_FR-ec5076ef402890c231a78a72d4fb38835162ee83be1bb633a4a8e35420a89955.hbs",
+          "sha256": "ec5076ef402890c231a78a72d4fb38835162ee83be1bb633a4a8e35420a89955",
+          "size": 320055,
+          "mime": "text/html"
+        },
+        "size": "A4"
+      },
+      "SEC_FR": {
+        "template": {
+          "path": "templates/bulletinByOrder-SEC_FR-5c47a90e162931cb072b79a2212b3504c89de7acdc13bfde786982ac48a21c50.hbs",
+          "sha256": "5c47a90e162931cb072b79a2212b3504c89de7acdc13bfde786982ac48a21c50",
+          "size": 328218,
+          "mime": "text/html"
+        },
+        "size": "A4"
+      }
+    }
+  },
+  "settings": {
+    "sessionMaxAgeHours": 24,
+    "idleLockMinutes": 0,
+    "pinRequired": false
+  },
+  "school": {
+    "orders": [
+      "MAT_FR",
+      "PRI_FR",
+      "SEC_FR"
+    ]
+  },
+  "plan": {
+    "modules": [
+      "SCOLARITE",
+      "NOTES",
+      "MATERNELLE",
+      "FINANCE",
+      "TRESORERIE",
+      "CAISSE",
+      "COMPTA",
+      "IMPORT"
+    ]
+  },
+  "auth": {
+    "recoveryCodeHash": "f42e61653ee06abb773967174838b00d93c1cc5edccd242d677a0e9cefeae3b8",
+    "recoveryCodeVersion": 1
+  },
+  "supabase": {
+    "enc": "AzXA9yS/fzR4DQUyF15Orxax/ZWrQiiW/zUE15fIKSxreNB7CEqrMFumwWmTO4W3KjuM1LKnLzZRyXZECpF9gdZQ8GC1VTjLMyef5ICFStFK8/XrKPmfFkDnL/2hnXVzPT0tE2uK4t3mlMYbaoF5RJ2n9fwPlH09ZX7NAJJTNXDAwBw+AnttVVvfaqsLSN2BQ3yPLjcm/Ee+2DHEn7Mewf6QJFrOMLZIW2R9w4vKJXRVsEAGclCW2tlJN9WucjYDt/jmUNZB1lzI7PM6h7IIKOp32fovzYewUaWGaVF8sPiFqka7E9bZE6cpBps/ksVilIIs72IQFjpNp1r+SQG+LiGSYIHib3Si446Lv8gIivENbYaab+epwsjpvDJu8c1U3noY/tkaIYmknt0J5tpqirvfevZ7E99GD8utLgaRe3jdmoOJbrpcQbJw4kfFyXnPQud7j7sSse9zTM4ulz8Ff8iky4GdH8nMbfq7QJ+bHgFXElU1Q2wYBY62bN8F/bu7zT9yI2AiZ0eInLbY93Zlre1JzQFoA6WJsRx/d967CejfypZuX68r9ny89gLG2UNsKs29k9VWE+c2Wg=="
+  },
+  "license": {
+    "enc": "EEvcnnN2mSVf+0IK8jk7oyCTlnYpjiPd7MAxOn5BJ7AoaZbOe4HT0cueBEOEsqQwHa9fEpjpCJ3JRaAsNTnnSmgwi7bQtpO2Dm4jFQInXdXwtro8gPWx+IGkwC6m4he7P5PUisft",
+    "key_version": 1
+  },
+  "license_plans": [],
+  "subscription_support": {}
+}
