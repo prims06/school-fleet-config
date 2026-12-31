@@ -47,7 +47,7 @@
     ]
   },
   "state": {
-    "enabled": true,
+    "enabled": false,
     "message": ""
   },
   "documentTemplates": {
